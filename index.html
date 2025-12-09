@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaylane Kimberly - Portfólio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin: 30px 0;
+        }
+
+        .section h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+
+        .experience-item {
+            padding: 15px;
+            border-left: 3px solid #667eea;
+            margin: 15px 0;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+
+        .experience-item h3 {
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .experience-item .date {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: transform 0.3s;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>👋 Olá! Eu sou a Kaylane Kimberly</h1>
+            <p class="subtitle">Estudante de Gestão de TI | Futura profissional de Cloud Computing</p>
+            
+            <div class="section">
+                <h2>🎓 Sobre Mim</h2>
+                <p>Estudante de Gestão da Tecnologia da Informação na UVA, apaixonada por tecnologia e cloud computing. 
+                Atualmente me especializando em AWS e buscando oportunidades de estágio para aplicar conhecimentos e crescer na área de TI.</p>
+            </div>
+
+            <div class="section">
+                <h2>💻 Habilidades Técnicas</h2>
+                <div class="skills">
+                    <span class="skill-tag">☁️ AWS Cloud</span>
+                    <span class="skill-tag">📊 Gestão de Projetos</span>
+                    <span class="skill-tag">🔄 Scrum & Kanban</span>
+                    <span class="skill-tag">💼 Pacote Office</span>
+                    <span class="skill-tag">🎨 Photoshop</span>
+                    <span class="skill-tag">🌐 HTML & CSS</span>
+                    <span class="skill-tag">🔐 Cibersegurança</span>
+                    <span class="skill-tag">🌍 Redes</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📚 Certificações e Cursos</h2>
+                <div class="experience-item">
+                    <h3>AWS re/Start + Cloud Practitioner</h3>
+                    <p class="date">Em andamento - 2025</p>
+                    <p>Programa intensivo de formação em AWS Cloud Computing</p>
+                </div>
+                <div class="experience-item">
+                    <h3>CC50 - Ciência da Computação</h3>
+                    <p class="date">Harvard University - 2025</p>
+                    <p>Fundamentos de programação e ciência da computação</p>
+                </div>
+                <div class="experience-item">
+                    <h3>Introdução à Cibersegurança</h3>
+                    <p class="date">FIAP - 2025</p>
+                    <p>Conceitos fundamentais de segurança da informação</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>💼 Experiência</h2>
+                <div class="experience-item">
+                    <h3>Atendente de Governança - Hotel Hilton</h3>
+                    <p class="date">Dez 2024 - Mar 2025</p>
+                    <p>Atendimento ao cliente e gestão de operações</p>
+                </div>
+                <div class="experience-item">
+                    <h3>Auxiliar Administrativo - Camões-Pinochio</h3>
+                    <p class="date">Abr 2023 - Jul 2024</p>
+                    <p>Suporte em RH e área administrativa</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📫 Contato</h2>
+                <div class="contact">
+                    <a href="mailto:kaylanekymberly1990@gmail.com" class="contact-btn">📧 Email</a>
+                    <a href="https://linkedin.com/in/kaylane-kimberly-09a6ba25b/" target="_blank" class="contact-btn">💼 LinkedIn</a>
+                    <a href="https://github.com/Kaylanekymberly" target="_blank" class="contact-btn">💻 GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
