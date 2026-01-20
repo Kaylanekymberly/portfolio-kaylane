@@ -1,2 +1,2 @@
 # portfolio-kaylane
-💼 Meu portfólio profissional
+ Meu portfólio profissional
